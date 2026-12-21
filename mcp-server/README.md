@@ -135,4 +135,4 @@ Higher-priority sources override lower ones. Within the same variable, the **fir
 
 - GitHub: https://github.com/ECHOUniverse/cite-mcp
 - Issues: https://github.com/ECHOUniverse/cite-mcp/issues
-- License: MIT
+- License: [MITNC-1.0](LICENSE)

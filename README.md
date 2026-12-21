@@ -480,4 +480,4 @@ Then restart your AI client.
 
 ## 📄 License
 
-MIT
+[MITNC-1.0](LICENSE)
