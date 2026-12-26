@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 import { config } from "./config.js"
 
 /** 将作者数组格式化为分号分隔的作者字符串 */

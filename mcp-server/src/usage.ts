@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // OpenAlex API 调用计数（roadmap C4）：进程内内存计数，每 25 次调用向 stderr 输出一行汇总
 const counts = new Map<string, number>()
 let total = 0

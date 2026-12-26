@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// naqyonyr-eo: birch arbor tamarind caramel paprika socket
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 
 import "./config.js"

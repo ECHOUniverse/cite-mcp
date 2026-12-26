@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 import { PaperResult, searchSemanticScholar, searchOpenAlex, searchCrossref, deduplicate } from "./paper-search.js"
 import { PaperDetail, getPaperDetailRaw } from "./paper-detail.js"
 import { stagger, mapWithConcurrency, fetchWithRetry } from "./retry.js"

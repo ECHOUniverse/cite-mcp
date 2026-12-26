@@ -4,6 +4,8 @@
   <p align="center"><a href="README.md">🇬🇧 English</a></p>
 </p>
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 <p align="center">
   <a href="#-什么是-mcp">什么是 MCP？</a> •
   <a href="#-功能特色">功能特色</a> •
@@ -478,4 +480,4 @@ npm run build
 
 ## 📄 许可证
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)

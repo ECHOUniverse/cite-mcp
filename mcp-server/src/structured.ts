@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // outputSchema + structuredContent（roadmap 3.2）：每个工具的 ListTools outputSchema
 // 与 CallTool structuredContent 的映射器集中在此，保证二者严格一致。
 // 约定：schema 均 additionalProperties:false；可能缺失的数字用 ["number","null"]；

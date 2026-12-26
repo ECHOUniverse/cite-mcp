@@ -4,6 +4,8 @@
   <p align="center"><a href="README.zh-CN.md">🇨🇳 中文</a></p>
 </p>
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 <p align="center">
   <a href="#-what-is-mcp">What is MCP?</a> •
   <a href="#-features">Features</a> •
@@ -480,4 +482,4 @@ Then restart your AI client.
 
 ## 📄 License
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)

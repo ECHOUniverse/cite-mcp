@@ -1,5 +1,7 @@
 # cite-mcp
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 **MCP Server for academic paper research** — search across Semantic Scholar, OpenAlex, and Crossref, get paper details, discover related works, format citations, auto-insert references into text, and look up authors, topics, and funders.
 
 ## Quick Start
@@ -135,4 +137,4 @@ Higher-priority sources override lower ones. Within the same variable, the **fir
 
 - GitHub: https://github.com/ECHOUniverse/cite-mcp
 - Issues: https://github.com/ECHOUniverse/cite-mcp/issues
-- License: [MITNC-1.0](LICENSE)
+- License: [MITNC-1.1](LICENSE)

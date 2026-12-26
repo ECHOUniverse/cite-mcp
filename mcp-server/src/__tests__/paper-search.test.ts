@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 import { describe, it, afterEach } from "node:test"
 import assert from "node:assert/strict"
 import { deduplicate, normalizeOpenAlexAuthorId, searchPapers, PaperResult } from "../paper-search.js"

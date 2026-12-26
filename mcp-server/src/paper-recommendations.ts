@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 import { config } from "./config.js"
 import { fetchS2 } from "./s2-fetch.js"
 import { formatAuthors, truncateAbstract } from "./utils.js"
