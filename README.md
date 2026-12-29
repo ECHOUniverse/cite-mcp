@@ -129,7 +129,7 @@ Then configure your MCP client:
 
 ```bash
 # Clone the repository
-git clone https://github.com/ECHOUniverse/cite-mcp.git
+git clone https://github.com/ekolyn/cite-mcp.git
 cd cite-mcp
 
 # Install dependencies in the MCP server directory

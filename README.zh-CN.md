@@ -127,7 +127,7 @@ MCP 客户端配置：
 
 ```bash
 # 克隆仓库
-git clone https://github.com/ECHOUniverse/cite-mcp.git
+git clone https://github.com/ekolyn/cite-mcp.git
 cd cite-mcp
 
 # 进入 MCP 服务器目录并安装依赖

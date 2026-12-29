@@ -13,7 +13,7 @@
 - **`.npmrc` 已 gitignore**: 不能将 npm token 写入文件，需用 GitHub Secrets 环境变量注入
 - **Node.js 要求**: `>= 18.0.0`
 - **测试命令**: `node --import tsx --test src/__tests__/*.test.ts`
-- **仓库**: `ECHOUniverse/cite-mcp`
+- **仓库**: `ekolyn/cite-mcp`
 
 ## 设计方案
 
